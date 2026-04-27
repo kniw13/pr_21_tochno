@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PR_21</string>
+    <string name="Peredat">Добавить пользователя</string>
+    <string name="Name">ИМЯ</string>
+    <string name="Surname">ГОД</string>
+    <string name="Del">Удалить</string>
+    <string name="UPD">Обновить</string>
+    <string name="Insert">Добавить</string>
+</resources>
